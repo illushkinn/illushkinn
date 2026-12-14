@@ -4,7 +4,7 @@
 
 ---
 
-### 🧠 AI Agent Designer · Design Systems · Growth Partner
+### 🧠 AI Dev Agent Workflows · Design Systems · Growth Partner
 
 Construyo productos digitales con foco en performance y experiencia de navegación.
 
