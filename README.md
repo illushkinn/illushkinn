@@ -16,6 +16,7 @@ Construyo productos digitales con foco en performance y experiencia de navegaci�
 |----------|-------|-------------|
 | **[The Brand Crew](https://github.com/illushkinn/the-brand-crew)** | HTML/CSS · Vercel | Landing page con typewriter GSAP, hero cascade, pricing split |
 | **[Luisito Playa Grande](https://github.com/illushkinn/luisito-playa-grande)** | Astro · Cart Modal | Menú digital con carrito, pedidos WhatsApp, estilo vintage brutalista |
+| **[MT Proyecto Tecnológico](https://thebrandcrew.lat/casos/mt-proyecto-tecnologico)** | Astro · OKLCH · Vercel | Landing para tienda de iPhones en Mar del Plata: hero responsive medido por viewport, galería bento y conversión a WhatsApp ([sitio en vivo](https://mt-proyecto-tecnologico.vercel.app)) |
 
 ---
 
